@@ -25,8 +25,8 @@ Useful links:
 
 Enrolment is done **once per lab**, by a PI or Lab Manager, **before** any team members register, using the *OMERO Server: User Enrolment Form (version 1.0)*.
 
-- Lab enrolment form: _link to be added_
-- Team member registration form: _link to be added_
+- [Lab enrolment form](https://forms.cloud.microsoft/e/Cwkmb8st3F)
+- [Team member registration form](https://forms.cloud.microsoft/e/wcTW2yGbE0)
 
 ### What enrolment gives you
 
